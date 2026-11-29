@@ -1,2 +1,2 @@
-# SCOLA-SAFESXAM-MOD
+# SCOLA-SAFEEXAM-MOD
 This app is modded by koboyy , if there is a problem chat telegram @henjing22
